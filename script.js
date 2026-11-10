@@ -1,129 +1,49 @@
 const translations = {
   ar: {
-    navAccounts: "حسابات السيرفر",
-    navAbout: "شرح السيرفر",
-    navContact: "التواصل",
-    heroEyebrow: "مجتمع تقني يجمع الإبداع بالتقنية",
-    heroWelcome: "مرحباً بك في",
-    heroDescription: "مساحتك للبرمجة والتصميم والحلول الرقمية. نطوّر الأفكار ونحوّلها إلى مشاريع وتجارب مميزة.",
-    discover: "اكتشف مجتمعنا",
-    contactUs: "تواصل معنا",
-    heroNote: "برمجة • تصميم • حلول رقمية",
-    accountsKicker: "ابقَ على تواصل",
-    accountsTitle: "حسابات السيرفر",
-    accountsDescription: "تابع MG CoDe عبر منصاتنا الرسمية.",
-    email: "البريد الإلكتروني",
-    discord: "ديسكورد",
-    communityServer: "مجتمع MG CoDe",
-    botSupport: "ديسكورد الدعم الخاص بالبوتات",
-    botSupportSub: "الدعم الفني ومساعدة البوتات",
-    aboutKicker: "تعرّف على مجتمعنا",
-    aboutTitle: "ما هو MG CoDe؟",
-    aboutIntro: "مرحباً بك في MG CoDe 💻✨ نحن مجتمع تقني متكامل يجمع بين شغف البرمجة وحلول الأعمال الرقمية. سيرفرنا مصمّم خصيصاً للمطورين، المصممين، وأصحاب السيرفرات والمشاريع الذين يبحثون عن الجودة والإبداع في مكان واحد 🚀",
-    offerTitle: "ماذا يقدم لك سيرفر MG CoDe؟",
-    featureWebTitle: "تطوير وتصميم المواقع الإلكترونية",
-    featureWebText: "تصميم وبناء مواقع حديثة ومخصصة بالكامل لتناسب متطلبات مشروعك أو علامتك التجارية.",
-    featureBotTitle: "برمجة بوتات الديسكورد",
-    featureBotText: "إنشاء بوتات متقدمة مخصصة للحماية والتذاكر والأنظمة الإدارية والتفاعل، بكفاءة وأداء عالٍ.",
-    featureDesignTitle: "التصميم والإبداع الرقمي",
-    featureDesignText: "واجهات مستخدم وتصاميم عصرية وهويات بصرية تمنح مشروعك مظهراً احترافياً وفريداً.",
-    featureScriptsTitle: "سكربتات وأنظمة جاهزة",
-    featureScriptsText: "متجر متكامل يوفر سكربتات وبرمجيات جاهزة للاستخدام المباشر، مجانية ومدفوعة.",
-    featureCommunityTitle: "مجتمع للمطورين",
-    featureCommunityText: "بيئة آمنة لتبادل الخبرات والأكواد ومناقشة الأفكار البرمجية والحصول على دعم فني لمساعدتك.",
-    contactKicker: "نحن هنا لمساعدتك",
-    contactTitle: "تواصل معي",
-    contactDescription: "للاستفسارات أو التعاون أو الدعم، يمكنك التواصل عبر إحدى الوسائل التالية.",
-    discordProfile: "حسابي على ديسكورد",
-    usernameLabel: "اسم المستخدم:",
-    emailContact: "التواصل عبر البريد الإلكتروني",
-    discordContact: "التواصل عبر ديسكورد",
-    footerText: "مجتمع يصنع الأفكار ويحوّلها إلى واقع رقمي.",
-    rights: "جميع الحقوق محفوظة."
+    navAccounts:"حسابات السيرفر",navAbout:"شرح السيرفر",navBots:"بوتات السيرفر",navInfo:"معلومات السيرفر",
+    heroEyebrow:"مجتمع تقني يجمع الإبداع بالتقنية",heroTitleA:"أهلاً بك في",heroText:"مساحة للمبرمجين والمصممين وأصحاب المشاريع، نشارك فيها المعرفة ونحوّل الأفكار إلى مشاريع رقمية.",
+    joinServer:"انضم إلى السيرفر",discover:"اكتشف المجتمع",metaOne:"برمجة وتطوير",metaTwo:"تصميم وإبداع",metaThree:"مجتمع متعاون",
+    kicker01:"01 / CONNECT",accountsTitle:"حسابات السيرفر",accountsSub:"تابعنا أو تواصل معنا عبر منصاتنا الرسمية.",email:"البريد الإلكتروني",mainDiscord:"سيرفر MG CoDe",techSupport:"الدعم الفني",botSupport:"دعم بوتات MG",
+    kicker02:"02 / ABOUT US",aboutTitle:"عن مجتمعنا",aboutSub:"كل ما تحتاجه لتطوير فكرتك في مكان واحد.",welcomeTitle:"مرحباً بك في MG CoDe ✨",welcomeText:"نحن مجتمع تقني متكامل يجمع بين شغف البرمجة وحلول الأعمال الرقمية. صُمّم سيرفرنا للمطورين والمصممين وأصحاب السيرفرات والمشاريع الذين يبحثون عن الجودة والإبداع في مكان واحد.",offersTitle:"ماذا يقدم لك سيرفر MG CoDe؟",
+    feature1Title:"تطوير وتصميم المواقع",feature1Text:"تصميم وبناء مواقع حديثة ومخصصة لتناسب متطلبات مشروعك أو علامتك التجارية.",feature2Title:"برمجة بوتات Discord",feature2Text:"إنشاء بوتات متقدمة للحماية والتذاكر والأنظمة الإدارية والتفاعل، بكفاءة عالية.",feature3Title:"التصميم والإبداع الرقمي",feature3Text:"واجهات مستخدم وتصاميم عصرية وهويات بصرية تمنح مشروعك مظهراً احترافياً.",feature4Title:"سكربتات وأنظمة جاهزة",feature4Text:"متجر يضم سكربتات وبرمجيات جاهزة للاستخدام، منها المجاني والمدفوع.",feature5Title:"مجتمع للمطورين",feature5Text:"بيئة لتبادل الخبرات والأكواد ومناقشة الأفكار والحصول على الدعم الفني.",
+    kicker03:"03 / OUR BOTS",botsTitle:"بوتات السيرفر",botsSub:"أدواتنا المصممة لتجعل إدارة مجتمعك أسهل.",securityTag:"حماية وأمان",securityDesc:"حماية سيرفرك والمساعدة في الحفاظ على بيئة آمنة ومنظمة.",systemTag:"إدارة وأنظمة",systemDesc:"مجموعة أدوات وأوامر لإدارة السيرفر وتنظيم التفاعل بين الأعضاء.",ticketTag:"تذاكر ودعم",ticketDesc:"نظام تذاكر يساعدك على استقبال طلبات الأعضاء ومتابعة الدعم.",inviteBot:"دعوة البوت",
+    kicker04:"04 / SERVER DETAILS",infoTitle:"معلومات السيرفر",infoSub:"التفاصيل الرسمية وطرق التواصل.",officialCommunity:"المجتمع الرسمي",techCommunity:"مجتمع البرمجة والتصميم",owner:"أونر السيرفر",coOwner:"كو أونر السيرفر",serverInvite:"رابط السيرفر",serverEmail:"البريد الإلكتروني",websiteName:"اسم الموقع",joinCommunity:"انضم إلى مجتمعنا",footerText:"مجتمع تقني يجمع الأفكار ويصنع الحلول.",rights:"جميع الحقوق محفوظة."
   },
   en: {
-    navAccounts: "Server Accounts",
-    navAbout: "About the Server",
-    navContact: "Contact",
-    heroEyebrow: "A tech community where creativity meets technology",
-    heroWelcome: "Welcome to",
-    heroDescription: "Your space for coding, design, and digital solutions. We develop ideas and turn them into distinctive projects and experiences.",
-    discover: "Discover Our Community",
-    contactUs: "Get in Touch",
-    heroNote: "Development • Design • Digital Solutions",
-    accountsKicker: "Stay Connected",
-    accountsTitle: "Server Accounts",
-    accountsDescription: "Follow MG CoDe across our official platforms.",
-    email: "Email",
-    discord: "Discord",
-    communityServer: "MG CoDe Community",
-    botSupport: "Bot Support Discord",
-    botSupportSub: "Technical support and bot assistance",
-    aboutKicker: "Get to Know Us",
-    aboutTitle: "What is MG CoDe?",
-    aboutIntro: "Welcome to MG CoDe 💻✨ We are an all-in-one tech community bringing together a passion for programming and digital business solutions. Our server is designed especially for developers, designers, and owners of servers and projects who seek quality and creativity in one place 🚀",
-    offerTitle: "What does the MG CoDe server offer?",
-    featureWebTitle: "Website Development & Design",
-    featureWebText: "Designing and building modern, fully customized websites to match your project or brand requirements.",
-    featureBotTitle: "Discord Bot Development",
-    featureBotText: "Building advanced custom bots for protection, tickets, administration systems, and interactive features with strong performance.",
-    featureDesignTitle: "Digital Design & Creativity",
-    featureDesignText: "User interfaces, modern designs, and visual identities that give your project a unique, professional look.",
-    featureScriptsTitle: "Ready-Made Scripts & Systems",
-    featureScriptsText: "A complete store offering ready-to-use scripts and software, both free and paid.",
-    featureCommunityTitle: "A Community for Developers",
-    featureCommunityText: "A safe environment to share experience and code, discuss programming ideas, and get technical support when you need it.",
-    contactKicker: "We're Here to Help",
-    contactTitle: "Contact Me",
-    contactDescription: "For questions, collaboration, or support, reach out through one of the channels below.",
-    discordProfile: "My Discord Account",
-    usernameLabel: "Username:",
-    emailContact: "Contact via Email",
-    discordContact: "Contact via Discord",
-    footerText: "A community that turns ideas into digital reality.",
-    rights: "All rights reserved."
+    navAccounts:"Server Accounts",navAbout:"About the Server",navBots:"Server Bots",navInfo:"Server Information",
+    heroEyebrow:"A tech community where creativity meets technology",heroTitleA:"Welcome to",heroText:"A space for developers, designers, and project owners to share knowledge and turn ideas into digital projects.",
+    joinServer:"Join the Server",discover:"Explore the Community",metaOne:"Code & Development",metaTwo:"Design & Creativity",metaThree:"A Helpful Community",
+    kicker01:"01 / CONNECT",accountsTitle:"Server Accounts",accountsSub:"Follow us or get in touch through our official platforms.",email:"Email Address",mainDiscord:"MG CoDe Community",techSupport:"Technical Support",botSupport:"MG Bots Support",
+    kicker02:"02 / ABOUT US",aboutTitle:"About Our Community",aboutSub:"Everything you need to develop your idea in one place.",welcomeTitle:"Welcome to MG CoDe ✨",welcomeText:"We are a technology community bringing together a passion for programming and digital business solutions. Our server is designed for developers, designers, server owners, and project creators looking for quality and creativity in one place.",offersTitle:"What does MG CoDe offer?",
+    feature1Title:"Website Development & Design",feature1Text:"Modern, custom-built websites tailored to your project and brand requirements.",feature2Title:"Discord Bot Development",feature2Text:"Advanced custom bots for security, tickets, administration, and interactive features.",feature3Title:"Digital Design & Creativity",feature3Text:"User interfaces, modern designs, and visual identities that give your project a professional look.",feature4Title:"Ready-made Scripts & Systems",feature4Text:"A store offering ready-to-use scripts and software, with both free and paid options.",feature5Title:"Developer Community",feature5Text:"A welcoming place to exchange knowledge and code, discuss ideas, and get technical support.",
+    kicker03:"03 / OUR BOTS",botsTitle:"Our Discord Bots",botsSub:"Tools built to make managing your community easier.",securityTag:"Security & Protection",securityDesc:"Helps protect your server and maintain a safer, more organized environment.",systemTag:"Management & Systems",systemDesc:"A collection of tools and commands to manage your server and organize member interactions.",ticketTag:"Tickets & Support",ticketDesc:"A ticket system to receive member requests and manage support conversations.",inviteBot:"Invite Bot",
+    kicker04:"04 / SERVER DETAILS",infoTitle:"Server Information",infoSub:"Official details and ways to contact us.",officialCommunity:"Official Community",techCommunity:"Programming & Design Community",owner:"Server Owner",coOwner:"Co-Owner",serverInvite:"Server Invite",serverEmail:"Email Address",serverName:"Server Name",joinCommunity:"Join Our Community",footerText:"A tech community connecting ideas and building solutions.",rights:"All rights reserved."
   }
 };
-
-const root = document.getElementById("html-root");
-const languageButton = document.getElementById("language-switch");
-const languageLabel = document.getElementById("language-label");
-const menuToggle = document.getElementById("menu-toggle");
-const mainNav = document.getElementById("main-nav");
-
+let currentLanguage = localStorage.getItem("mg-language") || "ar";
+const toggle = document.getElementById("languageToggle");
 function setLanguage(language) {
-  const selected = translations[language] ? language : "ar";
-  root.lang = selected;
-  root.dir = selected === "ar" ? "rtl" : "ltr";
-  document.title = selected === "ar" ? "MG CoDe | مجتمع تقني" : "MG CoDe | Tech Community";
-  document.querySelectorAll("[data-i18n]").forEach((element) => {
+  currentLanguage = language;
+  const isArabic = language === "ar";
+  document.documentElement.lang = language;
+  document.documentElement.dir = isArabic ? "rtl" : "ltr";
+  document.body.dir = isArabic ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i18n]").forEach(element => {
     const key = element.dataset.i18n;
-    if (translations[selected][key]) element.textContent = translations[selected][key];
+    if (translations[language][key]) element.textContent = translations[language][key];
   });
-  languageLabel.textContent = selected === "ar" ? "English" : "العربية";
-  languageButton.setAttribute("aria-label", selected === "ar" ? "Switch to English" : "التبديل إلى العربية");
-  localStorage.setItem("mg-code-language", selected);
+  if (toggle) toggle.querySelector("span").textContent = isArabic ? "English" : "العربية";
+  document.querySelector('meta[name="description"]').content = isArabic
+    ? "MG CoDe — مجتمع تقني للبرمجة والتصميم وحلول الأعمال الرقمية."
+    : "MG CoDe — A technology community for programming, design, and digital solutions.";
+  document.title = isArabic ? "MG CoDe | المجتمع التقني" : "MG CoDe | Tech Community";
+  localStorage.setItem("mg-language", language);
 }
-
-languageButton.addEventListener("click", () => {
-  setLanguage(root.lang === "ar" ? "en" : "ar");
-});
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = mainNav.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-  menuToggle.innerHTML = isOpen
-    ? '<i class="fa-solid fa-xmark"></i>'
-    : '<i class="fa-solid fa-bars"></i>';
-});
-
-mainNav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    mainNav.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
-  });
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-setLanguage(localStorage.getItem("mg-code-language") || "ar");
+if (toggle) toggle.addEventListener("click", () => setLanguage(currentLanguage === "ar" ? "en" : "ar"));
+const menuToggle = document.getElementById("menuToggle");
+const mobileNav = document.getElementById("mobileNav");
+if (menuToggle && mobileNav) menuToggle.addEventListener("click", () => mobileNav.classList.toggle("open"));
+if (mobileNav) mobileNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => mobileNav.classList.remove("open")));
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
+setLanguage(currentLanguage);

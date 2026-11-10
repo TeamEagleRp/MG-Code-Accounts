@@ -1,15 +1,23 @@
 MG CoDe Website
+================
 
-Pages:
-- index.html: Server accounts (main entry page)
-- accounts.html: Server accounts
-- about.html: About the server
-- contact.html: Contact
+طريقة التشغيل:
+1. فك ضغط الملف.
+2. افتح مجلد MG-CoDe-Website.
+3. افتح index.html باستخدام Chrome أو أي متصفح حديث.
 
-Shared files:
-- style.css: one shared stylesheet for all pages
-- script.js: shared language switcher and navigation behavior
-- assets/15.png: place your MG CoDe logo image here (exact filename required)
+اللغات:
+- الموقع يبدأ بالعربية.
+- زر اللغة أعلى الصفحة يبدّل كل النصوص بين العربية والإنجليزية.
+- يتم حفظ اختيار اللغة في المتصفح.
 
-The actual 15.png image was not present among the files available during packaging. Add your logo to the assets folder and keep its name exactly 15.png.
-Open index.html to start.
+الصور:
+لم تكن الصور الأصلية 9.png و10.png و11.png و15.png مرفقة مع الطلب، لذلك أُضيفت صور مؤقتة تحمل أسماء الملفات نفسها حتى يعمل الموقع مباشرة.
+استبدل الصور داخل مجلد assets بالصور الأصلية مع الحفاظ على أسماء الملفات:
+- 9.png: شعار السيرفر والموقع
+- 10.png: صورة بوت MG TICKET
+- 11.png: صورة بوت MG Security
+- 15.png: صورة بوت MG System
+
+ملاحظة:
+الخطوط وأيقونات Font Awesome تُحمّل من الإنترنت، لذلك يلزم اتصال بالإنترنت لظهورها بالشكل الكامل.
