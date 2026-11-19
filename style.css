@@ -10,3 +10,15 @@ body[dir="ltr"] .hero h1{letter-spacing:-2px}body[dir="ltr"] .section-kicker{let
 .bot-image img{display:block;width:min(100%,150px);height:min(100%,150px);aspect-ratio:1/1;object-fit:contain;object-position:center;border-radius:20px}
 .server-profile img{width:76px;height:76px;object-fit:contain;flex:0 0 auto}
 @media(max-width:680px){.bot-image{min-height:165px;height:165px}.bot-image img{width:125px;height:125px}}
+
+/* Kick platform account */
+.kick-icon img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    display: block;
+}
+
+.kick .social-icon {
+    background: rgba(83, 252, 24, 0.10);
+}
