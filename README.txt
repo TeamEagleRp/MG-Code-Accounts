@@ -1,23 +1,13 @@
 MG CoDe Website
-================
 
-طريقة التشغيل:
-1. فك ضغط الملف.
-2. افتح مجلد MG-CoDe-Website.
-3. افتح index.html باستخدام Chrome أو أي متصفح حديث.
+A bilingual Arabic/English community website for MG CoDe.
 
-اللغات:
-- الموقع يبدأ بالعربية.
-- زر اللغة أعلى الصفحة يبدّل كل النصوص بين العربية والإنجليزية.
-- يتم حفظ اختيار اللغة في المتصفح.
+Run locally: open index.html in a modern browser. Internet access is used for the Cairo/Inter fonts and Font Awesome social icons; the main layout and supplied background/logo images are local.
 
-الصور:
-لم تكن الصور الأصلية 9.png و10.png و11.png و15.png مرفقة مع الطلب، لذلك أُضيفت صور مؤقتة تحمل أسماء الملفات نفسها حتى يعمل الموقع مباشرة.
-استبدل الصور داخل مجلد assets بالصور الأصلية مع الحفاظ على أسماء الملفات:
-- 9.png: شعار السيرفر والموقع
-- 10.png: صورة بوت MG TICKET
-- 11.png: صورة بوت MG Security
-- 15.png: صورة بوت MG System
+Project files:
+- index.html: page content and links
+- style.css: responsive glass/blur visual design
+- script.js: language switch, mobile navigation, and current year
+- assets/: supplied MG CoDe logo and background image
 
-ملاحظة:
-الخطوط وأيقونات Font Awesome تُحمّل من الإنترنت، لذلك يلزم اتصال بالإنترنت لظهورها بالشكل الكامل.
+Social links and server details are based on the information supplied for this project. PayPal is shown as the account name “MG CoDe” only.
