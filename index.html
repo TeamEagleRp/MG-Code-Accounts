@@ -1,66 +1,404 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07101f"><meta name="description" content="MG CoDe — مجتمع عربي لإنشاء بوتات Discord ومواقع الويب والتصاميم.">
-  <title>MG CoDe — مجتمع البرمجة والتصميم</title><link rel="icon" href="assets/logo.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="backdrop"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
-  <header class="topbar glass">
-    <a class="brand" href="#home"><img src="assets/logo.png" alt=""><span>𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small><i class="verified fa-solid fa-circle-check" aria-label="Verified"></i></span></a>
-    <nav><a href="#accounts" data-ar="الحسابات" data-en="Accounts">الحسابات</a><a href="#about" data-ar="من نحن" data-en="About">من نحن</a><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a><a href="#info" data-ar="معلومات السيرفر" data-en="Server info">معلومات السيرفر</a></nav>
-    <button class="language" id="language" type="button"><i class="fa-solid fa-globe"></i><span>English</span></button>
-    <button class="menu-button" id="menuButton" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
-  </header>
-  <main id="home">
-    <div class="page active" data-page="accounts">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="live-dot"></span><span data-ar="مجتمع البرمجة والتصميم" data-en="A community for code & design">مجتمع البرمجة والتصميم</span></div>
-        <h1><span data-ar="فكرتك تبدأ" data-en="Your next idea">فكرتك تبدأ</span><br><em data-ar="من هنا" data-en="starts here">من هنا</em></h1>
-        <p data-ar="في MG CoDe نساعدك على تحويل أفكارك إلى بوتات Discord ومواقع ويب وتصاميم تصنع حضورك الرقمي." data-en="At MG CoDe, we help turn your ideas into Discord bots, websites, and designs that shape your digital presence.">في MG CoDe نساعدك على تحويل أفكارك إلى بوتات Discord ومواقع ويب وتصاميم تصنع حضورك الرقمي.</p>
-        <div class="hero-actions"><a class="button primary" href="https://discord.gg/yUHKU2Xuhd" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span data-ar="انضم إلى مجتمعنا" data-en="Join our community">انضم إلى مجتمعنا</span><i class="fa-solid fa-arrow-up-right-from-square arrow"></i></a></div>
-        <div class="hero-tags"><span><i class="fa-solid fa-robot"></i><b data-ar="بوتات" data-en="Bots">بوتات</b></span><span><i class="fa-solid fa-globe"></i><b data-ar="مواقع" data-en="Websites">مواقع</b></span><span><i class="fa-solid fa-wand-magic-sparkles"></i><b data-ar="تصاميم" data-en="Designs">تصاميم</b></span></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07101f" />
+    <meta
+      name="description"
+      content="MG CoDe — مجتمع عربي لإنشاء بوتات Discord ومواقع الويب والتصاميم."
+    />
+    <title>MG CoDe — مجتمع البرمجة والتصميم</title>
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <header class="topbar glass">
+      <a class="brand" href="#home"
+        ><img src="assets/logo.png" alt="" /><span
+          >𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small
+          ><i
+            class="verified fa-solid fa-circle-check"
+            aria-label="Verified"
+          ></i></span
+      ></a>
+      <nav>
+        <a href="#accounts" data-ar="الحسابات" data-en="Accounts">الحسابات</a
+        ><a href="#about" data-ar="من نحن" data-en="About">من نحن</a
+        ><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a
+        ><a href="#info" data-ar="معلومات السيرفر" data-en="Server info"
+          >معلومات السيرفر</a
+        >
+      </nav>
+      <button class="language" id="language" type="button">
+        <i class="fa-solid fa-globe"></i><span>English</span>
+      </button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </header>
+    <main id="home">
+      <div class="page active" data-page="accounts">
+        <section class="hero wrap">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="live-dot"></span
+              ><span
+                data-ar="مجتمع البرمجة والتصميم"
+                data-en="A community for code & design"
+                >مجتمع البرمجة والتصميم</span
+              >
+            </div>
+            <h1>
+              <span data-ar="فكرتك تبدأ" data-en="Your next idea"
+                >فكرتك تبدأ</span
+              ><br /><em data-ar="من هنا" data-en="starts here">من هنا</em>
+            </h1>
+            <p
+              data-ar="في MG CoDe نساعدك على تحويل أفكارك إلى بوتات Discord ومواقع ويب وتصاميم تصنع حضورك الرقمي."
+              data-en="At MG CoDe, we help turn your ideas into Discord bots, websites, and designs that shape your digital presence."
+            >
+              في MG CoDe نساعدك على تحويل أفكارك إلى بوتات Discord ومواقع ويب
+              وتصاميم تصنع حضورك الرقمي.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button primary"
+                href="https://discord.gg/yUHKU2Xuhd"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-discord"></i
+                ><span data-ar="انضم إلى مجتمعنا" data-en="Join our community"
+                  >انضم إلى مجتمعنا</span
+                ><i class="fa-solid fa-arrow-up-right-from-square arrow"></i
+              ></a>
+            </div>
+            <div class="hero-tags">
+              <span
+                ><i class="fa-solid fa-robot"></i
+                ><b data-ar="بوتات" data-en="Bots">بوتات</b></span
+              ><span
+                ><i class="fa-solid fa-globe"></i
+                ><b data-ar="مواقع" data-en="Websites">مواقع</b></span
+              ><span
+                ><i class="fa-solid fa-wand-magic-sparkles"></i
+                ><b data-ar="تصاميم" data-en="Designs">تصاميم</b></span
+              >
+            </div>
+          </div>
+        </section>
+        <section class="section wrap" id="accounts">
+          <div class="section-head">
+            <div>
+              <span class="kicker">CONNECT</span>
+              <h2 data-ar="حسابات السيرفر" data-en="Our social accounts">
+                حسابات السيرفر
+              </h2>
+              <p
+                data-ar="تابعنا أو تواصل معنا عبر منصتك المفضلة."
+                data-en="Follow along or get in touch on your favorite platform."
+              >
+                تابعنا أو تواصل معنا عبر منصتك المفضلة.
+              </p>
+            </div>
+          </div>
+          <div class="social-grid">
+            <a
+              class="social-card glass discord"
+              href="https://discord.gg/yUHKU2Xuhd"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><i class="fa-brands fa-discord"></i></span
+              ><span class="social-copy"
+                ><b>Discord</b
+                ><small data-ar="السيرفر الرسمي" data-en="Official server"
+                  >السيرفر الرسمي</small
+                ></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+            <a
+              class="social-card glass support"
+              href="https://discord.gg/WAdNz4veMM"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><i class="fa-solid fa-headset"></i></span
+              ><span class="social-copy"
+                ><b data-ar="سيرفر الدعم" data-en="Support server"
+                  >سيرفر الدعم</b
+                ><small data-ar="نحن هنا لمساعدتك" data-en="Here to help"
+                  >نحن هنا لمساعدتك</small
+                ></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+            <a
+              class="social-card glass tiktok"
+              href="https://www.tiktok.com/@mg7code"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><i class="fa-brands fa-tiktok"></i></span
+              ><span class="social-copy"
+                ><b>TikTok</b><small>@mg7code</small></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+            <a
+              class="social-card glass kick"
+              href="https://kick.com/mg7app"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><img src="assets/image.png" alt="Kick" /></span
+              ><span class="social-copy"><b>Kick</b><small>mg7app</small></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+            <a
+              class="social-card glass instagram"
+              href="https://www.instagram.com/mg7code?fqnt=amp0MzhhOHRydWR6&utm_source=qr"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><i class="fa-brands fa-instagram"></i></span
+              ><span class="social-copy"
+                ><b>Instagram</b><small>@mg7code</small></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+
+            <a
+              class="social-card glass snapcat"
+              href="https://www.snapchat.com/add/mg7code"
+              target="_blank"
+              rel="noopener"
+              ><span class="social-icon"
+                ><i class="fa-brands fa-snapchat"></i></span
+              ><span class="social-copy"
+                ><b>Snapchat</b><small>@mg7code</small></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+          
+            <a class="social-card glass email" href="mailto:mg7app@gmail.com"
+              ><span class="social-icon"
+                ><i class="fa-regular fa-envelope"></i></span
+              ><span class="social-copy"
+                ><b data-ar="البريد الإلكتروني" data-en="Email"
+                  >البريد الإلكتروني</b
+                ><small>mg7app@gmail.com</small></span
+              ><i class="fa-solid fa-arrow-up-right-from-square external"></i
+            ></a>
+          </div>
+        </section>
       </div>
-
-    </section>
-    <section class="section wrap" id="accounts">
-      <div class="section-head"><div><span class="kicker">CONNECT</span><h2 data-ar="حسابات السيرفر" data-en="Our social accounts">حسابات السيرفر</h2><p data-ar="تابعنا أو تواصل معنا عبر منصتك المفضلة." data-en="Follow along or get in touch on your favorite platform.">تابعنا أو تواصل معنا عبر منصتك المفضلة.</p></div></div>
-      <div class="social-grid">
-        <a class="social-card glass discord" href="https://discord.gg/yUHKU2Xuhd" target="_blank" rel="noopener"><span class="social-icon"><i class="fa-brands fa-discord"></i></span><span class="social-copy"><b>Discord</b><small data-ar="السيرفر الرسمي" data-en="Official server">السيرفر الرسمي</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
-        <a class="social-card glass support" href="https://discord.gg/WAdNz4veMM" target="_blank" rel="noopener"><span class="social-icon"><i class="fa-solid fa-headset"></i></span><span class="social-copy"><b data-ar="سيرفر الدعم" data-en="Support server">سيرفر الدعم</b><small data-ar="نحن هنا لمساعدتك" data-en="Here to help">نحن هنا لمساعدتك</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
-        <a class="social-card glass tiktok" href="https://www.tiktok.com/@mg7code" target="_blank" rel="noopener"><span class="social-icon"><i class="fa-brands fa-tiktok"></i></span><span class="social-copy"><b>TikTok</b><small>@mg7code</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
-        <a class="social-card glass kick" href="https://kick.com/mg7app" target="_blank" rel="noopener"><span class="social-icon"><img src="assets/image.png" alt="Kick"></span><span class="social-copy"><b>Kick</b><small>mg7app</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
-        <a class="social-card glass instagram" href="https://www.instagram.com/mg7code?fqnt=amp0MzhhOHRydWR6&utm_source=qr" target="_blank" rel="noopener"><span class="social-icon"><i class="fa-brands fa-instagram"></i></span><span class="social-copy"><b>Instagram</b><small>@mg7code</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
-        <a class="social-card glass email" href="mailto:mg7app@gmail.com"><span class="social-icon"><i class="fa-regular fa-envelope"></i></span><span class="social-copy"><b data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</b><small>mg7app@gmail.com</small></span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
+      <div class="page" data-page="about">
+        <section class="section wrap" id="about">
+          <div class="section-head">
+            <div>
+              <span class="kicker">ABOUT US</span>
+              <h2 data-ar="من نحن" data-en="A little about us">من نحن</h2>
+              <p
+                data-ar="مساحة تجمع الشغف التقني مع الإبداع."
+                data-en="Where technical curiosity meets creative thinking."
+              >
+                مساحة تجمع الشغف التقني مع الإبداع.
+              </p>
+            </div>
+          </div>
+          <div class="about-panel glass">
+            <div class="about-mark"><img src="assets/logo.png" alt="" /></div>
+            <div class="about-text">
+              <span
+                class="mini-label"
+                data-ar="أهلاً بك في MG CoDe"
+                data-en="Welcome to MG CoDe"
+                >أهلاً بك في MG CoDe</span
+              >
+              <h3
+                data-ar="نحوّل الأفكار إلى تجارب رقمية."
+                data-en="Turning ideas into digital experiences."
+              >
+                نحوّل الأفكار إلى تجارب رقمية.
+              </h3>
+              <p
+                data-ar="نحن مجتمع يهتم بإنشاء بوتات Discord ومواقع الويب والتصاميم. نجمع أصحاب الأفكار والمطورين والمصممين في مكان واحد، لنتشارك الخبرة ونبني مشاريع جميلة وعملية."
+                data-en="We are a community focused on creating Discord bots, websites, and visual designs. We bring idea makers, developers, and designers together to share knowledge and build useful, polished projects."
+              >
+                نحن مجتمع يهتم بإنشاء بوتات Discord ومواقع الويب والتصاميم. نجمع
+                أصحاب الأفكار والمطورين والمصممين في مكان واحد، لنتشارك الخبرة
+                ونبني مشاريع جميلة وعملية.
+              </p>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
-    </div>
-    <div class="page" data-page="about">
-    <section class="section wrap" id="about">
-      <div class="section-head"><div><span class="kicker">ABOUT US</span><h2 data-ar="من نحن" data-en="A little about us">من نحن</h2><p data-ar="مساحة تجمع الشغف التقني مع الإبداع." data-en="Where technical curiosity meets creative thinking.">مساحة تجمع الشغف التقني مع الإبداع.</p></div></div>
-      <div class="about-panel glass"><div class="about-mark"><img src="assets/logo.png" alt=""></div><div class="about-text"><span class="mini-label" data-ar="أهلاً بك في MG CoDe" data-en="Welcome to MG CoDe">أهلاً بك في MG CoDe</span><h3 data-ar="نحوّل الأفكار إلى تجارب رقمية." data-en="Turning ideas into digital experiences.">نحوّل الأفكار إلى تجارب رقمية.</h3><p data-ar="نحن مجتمع يهتم بإنشاء بوتات Discord ومواقع الويب والتصاميم. نجمع أصحاب الأفكار والمطورين والمصممين في مكان واحد، لنتشارك الخبرة ونبني مشاريع جميلة وعملية." data-en="We are a community focused on creating Discord bots, websites, and visual designs. We bring idea makers, developers, and designers together to share knowledge and build useful, polished projects.">نحن مجتمع يهتم بإنشاء بوتات Discord ومواقع الويب والتصاميم. نجمع أصحاب الأفكار والمطورين والمصممين في مكان واحد، لنتشارك الخبرة ونبني مشاريع جميلة وعملية.</p></div></div>
-    </section>
-    </div>
-    <div class="page" data-page="services">
-    <section class="section wrap" id="services">
-      <div class="section-head"><div><span class="kicker">WHAT WE DO</span><h2 data-ar="من الفكرة إلى الإطلاق" data-en="From idea to launch">من الفكرة إلى الإطلاق</h2><p data-ar="ثلاثة مجالات، ومساحة واحدة للإبداع." data-en="Three creative fields, one place to make them real.">ثلاثة مجالات، ومساحة واحدة للإبداع.</p></div></div>
-      <div class="service-grid"><article class="service-card glass"><span class="service-icon blue"><i class="fa-solid fa-robot"></i></span><span class="service-no">01</span><h3 data-ar="إنشاء بوتات Discord" data-en="Discord bot creation">إنشاء بوتات Discord</h3><p data-ar="بوتات مصممة لخدمة مجتمعك، وتنظيمه، وإضافة التجربة التي تناسبه." data-en="Bots tailored to support and organize your community, with features that fit your needs.">بوتات مصممة لخدمة مجتمعك، وتنظيمه، وإضافة التجربة التي تناسبه.</p></article><article class="service-card glass"><span class="service-icon violet"><i class="fa-solid fa-window-maximize"></i></span><span class="service-no">02</span><h3 data-ar="إنشاء مواقع الويب" data-en="Website creation">إنشاء مواقع الويب</h3><p data-ar="مواقع مرتبة وسهلة الاستخدام، تعرّف بمشروعك وتمنحه حضوراً واضحاً." data-en="Clean, easy-to-use websites that introduce your project and give it a clear presence.">مواقع مرتبة وسهلة الاستخدام، تعرّف بمشروعك وتمنحه حضوراً واضحاً.</p></article><article class="service-card glass"><span class="service-icon pink"><i class="fa-solid fa-palette"></i></span><span class="service-no">03</span><h3 data-ar="إنشاء التصاميم" data-en="Design creation">إنشاء التصاميم</h3><p data-ar="تصاميم وهوية بصرية تمنح أفكارك شكلاً مميزاً ومتناسقاً." data-en="Visuals and identities that give your ideas a distinctive, consistent look.">تصاميم وهوية بصرية تمنح أفكارك شكلاً مميزاً ومتناسقاً.</p></article></div>
-    </section>
-    </div>
-    <div class="page" data-page="info">
-    <section class="section wrap" id="info">
-      <div class="section-head"><div><span class="kicker">SERVER DETAILS</span><h2 data-ar="معلومات السيرفر" data-en="Server information">معلومات السيرفر</h2><p data-ar="التفاصيل الرسمية وطرق التواصل." data-en="Official details and ways to reach us.">التفاصيل الرسمية وطرق التواصل.</p></div></div>
-      <div class="server-panel glass"><div class="server-heading"><img src="assets/logo.png" alt=""><div><span class="server-badge"><i class="fa-solid fa-circle-check"></i><span data-ar="المجتمع الرسمي" data-en="Official community">المجتمع الرسمي</span></span><h3>𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small></h3><p data-ar="مجتمع البرمجة والتصميم" data-en="A coding and design community">مجتمع البرمجة والتصميم</p></div></div><div class="details-grid"><div class="detail"><span data-ar="أونر السيرفر" data-en="Server owner">أونر السيرفر</span><b>@mg7code</b></div><div class="detail"><span data-ar="كو أونر السيرفر" data-en="Co-owner">كو أونر السيرفر</span><b>@sh7code</b></div><div class="detail"><span data-ar="اسم السيرفر" data-en="Server name">اسم السيرفر</span><b>𝗠𝗚 𝗖𝗼𝗗𝗲 &lt;/&gt;</b></div><div class="detail"><span>PayPal</span><b>MG CoDe</b></div><div class="detail"><span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span><a href="mailto:mg7app@gmail.com">mg7app@gmail.com</a></div><div class="detail"><span data-ar="رابط السيرفر" data-en="Server invite">رابط السيرفر</span><a href="https://discord.gg/yUHKU2Xuhd" target="_blank" rel="noopener">discord.gg/yUHKU2Xuhd <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div><a class="button primary join-button" href="https://discord.gg/yUHKU2Xuhd" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i><span data-ar="انضم إلى MG CoDe" data-en="Join MG CoDe">انضم إلى MG CoDe</span></a></div>
-    </section>
-    </div>
-  </main>
-  <footer class="footer wrap"><a class="brand footer-brand" href="#home"><img src="assets/logo.png" alt=""><span>𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small><i class="verified fa-solid fa-circle-check"></i></span></a><span data-ar="مجتمع يصنعه الإبداع." data-en="Built by a creative community.">مجتمع يصنعه الإبداع.</span><span>© <span id="year"></span> MG CoDe</span></footer>
-  <script src="script.js"></script>
-</body></html>
-
-
+      <div class="page" data-page="services">
+        <section class="section wrap" id="services">
+          <div class="section-head">
+            <div>
+              <span class="kicker">WHAT WE DO</span>
+              <h2 data-ar="من الفكرة إلى الإطلاق" data-en="From idea to launch">
+                من الفكرة إلى الإطلاق
+              </h2>
+              <p
+                data-ar="ثلاثة مجالات، ومساحة واحدة للإبداع."
+                data-en="Three creative fields, one place to make them real."
+              >
+                ثلاثة مجالات، ومساحة واحدة للإبداع.
+              </p>
+            </div>
+          </div>
+          <div class="service-grid">
+            <article class="service-card glass">
+              <span class="service-icon blue"
+                ><i class="fa-solid fa-robot"></i></span
+              ><span class="service-no">01</span>
+              <h3 data-ar="إنشاء بوتات Discord" data-en="Discord bot creation">
+                إنشاء بوتات Discord
+              </h3>
+              <p
+                data-ar="بوتات مصممة لخدمة مجتمعك، وتنظيمه، وإضافة التجربة التي تناسبه."
+                data-en="Bots tailored to support and organize your community, with features that fit your needs."
+              >
+                بوتات مصممة لخدمة مجتمعك، وتنظيمه، وإضافة التجربة التي تناسبه.
+              </p>
+            </article>
+            <article class="service-card glass">
+              <span class="service-icon violet"
+                ><i class="fa-solid fa-window-maximize"></i></span
+              ><span class="service-no">02</span>
+              <h3 data-ar="إنشاء مواقع الويب" data-en="Website creation">
+                إنشاء مواقع الويب
+              </h3>
+              <p
+                data-ar="مواقع مرتبة وسهلة الاستخدام، تعرّف بمشروعك وتمنحه حضوراً واضحاً."
+                data-en="Clean, easy-to-use websites that introduce your project and give it a clear presence."
+              >
+                مواقع مرتبة وسهلة الاستخدام، تعرّف بمشروعك وتمنحه حضوراً واضحاً.
+              </p>
+            </article>
+            <article class="service-card glass">
+              <span class="service-icon pink"
+                ><i class="fa-solid fa-palette"></i></span
+              ><span class="service-no">03</span>
+              <h3 data-ar="إنشاء التصاميم" data-en="Design creation">
+                إنشاء التصاميم
+              </h3>
+              <p
+                data-ar="تصاميم وهوية بصرية تمنح أفكارك شكلاً مميزاً ومتناسقاً."
+                data-en="Visuals and identities that give your ideas a distinctive, consistent look."
+              >
+                تصاميم وهوية بصرية تمنح أفكارك شكلاً مميزاً ومتناسقاً.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
+      <div class="page" data-page="info">
+        <section class="section wrap" id="info">
+          <div class="section-head">
+            <div>
+              <span class="kicker">SERVER DETAILS</span>
+              <h2 data-ar="معلومات السيرفر" data-en="Server information">
+                معلومات السيرفر
+              </h2>
+              <p
+                data-ar="التفاصيل الرسمية وطرق التواصل."
+                data-en="Official details and ways to reach us."
+              >
+                التفاصيل الرسمية وطرق التواصل.
+              </p>
+            </div>
+          </div>
+          <div class="server-panel glass">
+            <div class="server-heading">
+              <img src="assets/logo.png" alt="" />
+              <div>
+                <span class="server-badge"
+                  ><i class="fa-solid fa-circle-check"></i
+                  ><span data-ar="المجتمع الرسمي" data-en="Official community"
+                    >المجتمع الرسمي</span
+                  ></span
+                >
+                <h3>𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small></h3>
+                <p
+                  data-ar="مجتمع البرمجة والتصميم"
+                  data-en="A coding and design community"
+                >
+                  مجتمع البرمجة والتصميم
+                </p>
+              </div>
+            </div>
+            <div class="details-grid">
+              <div class="detail">
+                <span data-ar="أونر السيرفر" data-en="Server owner"
+                  >أونر السيرفر</span
+                ><b>@mg7code</b>
+              </div>
+              <div class="detail">
+                <span data-ar="كو أونر السيرفر" data-en="Co-owner"
+                  >كو أونر السيرفر</span
+                ><b>@sh7code</b>
+              </div>
+              <div class="detail">
+                <span data-ar="اسم السيرفر" data-en="Server name"
+                  >اسم السيرفر</span
+                ><b>𝗠𝗚 𝗖𝗼𝗗𝗲 &lt;/&gt;</b>
+              </div>
+              <div class="detail"><span>PayPal</span><b>MG CoDe</b></div>
+              <div class="detail">
+                <span data-ar="البريد الإلكتروني" data-en="Email"
+                  >البريد الإلكتروني</span
+                ><a href="mailto:mg7app@gmail.com">mg7app@gmail.com</a>
+              </div>
+              <div class="detail">
+                <span data-ar="رابط السيرفر" data-en="Server invite"
+                  >رابط السيرفر</span
+                ><a
+                  href="https://discord.gg/yUHKU2Xuhd"
+                  target="_blank"
+                  rel="noopener"
+                  >discord.gg/yUHKU2Xuhd
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </div>
+            <a
+              class="button primary join-button"
+              href="https://discord.gg/yUHKU2Xuhd"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-discord"></i
+              ><span data-ar="انضم إلى MG CoDe" data-en="Join MG CoDe"
+                >انضم إلى MG CoDe</span
+              ></a
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer wrap">
+      <a class="brand footer-brand" href="#home"
+        ><img src="assets/logo.png" alt="" /><span
+          >𝗠𝗚 𝗖𝗼𝗗𝗲 <small>&lt;/&gt;</small
+          ><i class="verified fa-solid fa-circle-check"></i></span></a
+      ><span
+        data-ar="مجتمع يصنعه الإبداع."
+        data-en="Built by a creative community."
+        >مجتمع يصنعه الإبداع.</span
+      ><span>© <span id="year"></span> MG CoDe</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
